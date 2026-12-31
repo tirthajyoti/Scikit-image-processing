@@ -1,0 +1,10 @@
+# Python 3.11/3.12, for current scikit-image APIs.
+# Older examples use compare_ssim, circle, skeletonize_3d, pad, multichannel
+# and selem, which may require notebook migration. See requirements-legacy.txt
+# for an archival version profile (not a guarantee of all notebooks running).
+notebook
+ipykernel
+numpy
+scipy
+matplotlib
+scikit-image

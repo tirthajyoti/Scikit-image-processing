@@ -1,0 +1,9 @@
+# Historical scikit-image APIs; use an isolated Python 3.8 environment.
+# Some examples still have obsolete or moved import paths.
+# Archival only: these old versions are no longer a maintained environment.
+notebook<7
+ipykernel<7
+numpy<1.24
+scipy<1.9
+matplotlib<3.6
+scikit-image==0.17.2
