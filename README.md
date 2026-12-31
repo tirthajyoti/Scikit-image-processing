@@ -109,3 +109,18 @@ You should see the following output. If you see this, you are all set to go!
 
 [Unsharp mask](https://github.com/tirthajyoti/Scikit-image-processing/blob/master/Unsharp_mask.ipynb)<br>
 <img src="https://github.com/tirthajyoti/Scikit-image-processing/blob/master/images/unsharp_mask.PNG" width="400" height="400" />
+
+
+## Reproducible notebook execution
+
+Use Python 3.12 or 3.13 in an isolated environment. From the repository root:
+
+```bash
+python -m pip install -r requirements-dev.txt
+python -m pytest -q
+python scripts/run_notebooks.py --ci
+```
+
+Use `python -m notebook` for interactive exploration. GitHub Actions executes
+all notebooks in new kernels and uploads outputs as artifacts; checked-in
+notebooks intentionally have no stale execution outputs. See MODERNIZATION_REPORT.md.
